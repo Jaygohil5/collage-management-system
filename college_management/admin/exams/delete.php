@@ -1,0 +1,52 @@
+<?php
+
+session_start();
+
+if (!isset($_SESSION["admin_id"])) {
+    header("Location: ../login.php");
+    exit();
+}
+
+require_once "../../config/database.php";
+
+// Support common connection variable names used by database.php.
+$conn = $conn ?? ($con ?? ($connection ?? null));
+
+if (!$conn instanceof mysqli) {
+    die("Database connection is unavailable.");
+}
+
+$id = intval($_GET["id"] ?? 0);
+
+if ($id <= 0) {
+    header("Location: index.php");
+    exit();
+}
+
+$sql = "DELETE FROM exams WHERE id = ?";
+
+$stmt = mysqli_prepare($conn, $sql);
+
+if (!$stmt) {
+    die("SQL Prepare Error: " . mysqli_error($conn));
+}
+
+mysqli_stmt_bind_param(
+    $stmt,
+    "i",
+    $id
+);
+
+if (mysqli_stmt_execute($stmt)) {
+
+    header("Location: index.php?success=exam_deleted");
+    exit();
+
+} else {
+
+    header("Location: index.php?error=delete_failed");
+    exit();
+
+}
+
+?>

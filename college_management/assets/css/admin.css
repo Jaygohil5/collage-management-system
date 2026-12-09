@@ -1,0 +1,158 @@
+/* ===================================
+   ADMIN DASHBOARD
+=================================== */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+}
+
+/* Sidebar */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+}
+
+
+/* ==============================
+   SIDEBAR
+============================== */
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    width: 250px;
+    height: 100vh;
+
+    background-color: #1e293b;
+    color: white;
+
+    padding-top: 20px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    z-index: 1000;
+}
+
+
+/* Sidebar Scrollbar */
+
+.sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+    background: #1e293b;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: #64748b;
+    border-radius: 10px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+
+.sidebar .logo {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+
+.sidebar a {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+
+    padding: 13px 25px;
+    margin: 3px 10px;
+
+    border-radius: 6px;
+}
+
+
+.sidebar a:hover {
+    background-color: #334155;
+    color: white;
+}
+/* Main Content */
+
+.main-content {
+    margin-left: 250px;
+    min-height: 100vh;
+}
+
+/* Top Navbar */
+
+.topbar {
+    height: 65px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.topbar h4 {
+    margin: 0;
+}
+
+/* Dashboard Content */
+
+.dashboard-content {
+    padding: 30px;
+}
+
+/* Cards */
+
+.dashboard-card {
+    border: none;
+    border-radius: 10px;
+    padding: 20px;
+    color: white;
+    min-height: 130px;
+}
+
+.dashboard-card h6 {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.dashboard-card h2 {
+    font-size: 32px;
+    margin: 0;
+}
+
+/* Table */
+
+.dashboard-table {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 200px;
+    }
+
+    .main-content {
+        margin-left: 200px;
+    }
+
+}

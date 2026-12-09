@@ -1,0 +1,708 @@
+/* =========================================
+   STUDENT PANEL CSS
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+    overflow-x: hidden;
+}
+
+
+/* =========================================
+   STUDENT LAYOUT
+   ========================================= */
+
+.student-layout {
+    min-height: 100vh;
+    width: 100%;
+}
+
+
+/* =========================================
+   SIDEBAR
+   ========================================= */
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 240px;
+    height: 100vh;
+    background: #0f172a;
+    color: #ffffff;
+    padding: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    z-index: 1000;
+}
+
+.sidebar-header {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    background: #020617;
+    border-bottom: 1px solid #1e293b;
+}
+
+.sidebar-header h4 {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.sidebar a {
+    display: block;
+    width: 100%;
+    padding: 14px 20px;
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 15px;
+    border-left: 3px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.sidebar a:hover {
+    background: #1e293b;
+    color: #ffffff;
+    border-left-color: #3b82f6;
+}
+
+.sidebar a.active {
+    background: #1e293b;
+    color: #ffffff;
+    border-left-color: #3b82f6;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   MAIN CONTENT
+   ========================================= */
+
+.main-content {
+    margin-left: 240px;
+    min-height: 100vh;
+    width: calc(100% - 240px);
+    min-width: 0;
+    overflow-x: hidden;
+}
+
+
+/* =========================================
+   TOPBAR
+   ========================================= */
+
+.topbar {
+    min-height: 75px;
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+}
+
+.topbar h3 {
+    margin: 0;
+    font-size: 23px;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.topbar p {
+    margin: 4px 0 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.student-name {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #f1f5f9;
+    padding: 9px 14px;
+    border-radius: 8px;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+/* =========================================
+   CONTAINER
+   ========================================= */
+
+.container-fluid {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+/* =========================================
+   DASHBOARD CARDS
+   ========================================= */
+
+.stat-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+    transition: all 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+.stat-card h6 {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.stat-card h3 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.stat-icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
+   CONTENT CARD
+   ========================================= */
+
+.content-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+}
+
+.content-card h5 {
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.content-card p {
+    color: #64748b;
+}
+
+
+/* =========================================
+   DASHBOARD ACTION CARDS
+   ========================================= */
+
+.dashboard-action {
+    height: 100%;
+    padding: 25px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.dashboard-action:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+.dashboard-action .action-icon {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.dashboard-action h5 {
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.dashboard-action p {
+    color: #64748b;
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   PROFILE
+   ========================================= */
+
+.profile-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 20px;
+}
+
+.profile-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #e0f2fe;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+}
+
+.profile-name {
+    font-size: 23px;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.profile-email {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.info-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 15px;
+    height: 100%;
+}
+
+.info-box .label {
+    display: block;
+    color: #64748b;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.info-box .value {
+    display: block;
+    color: #1e293b;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   SUBJECT CARDS
+   ========================================= */
+
+.subject-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+    transition: 0.2s ease;
+}
+
+.subject-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+.subject-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    background: #eff6ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.subject-card h5 {
+    color: #1e293b;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.subject-card p {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+
+/* =========================================
+   ATTENDANCE
+   ========================================= */
+
+.attendance-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+}
+
+.attendance-percentage {
+    font-size: 30px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.progress {
+    height: 8px;
+    border-radius: 10px;
+    background: #e2e8f0;
+}
+
+.progress-bar {
+    border-radius: 10px;
+}
+
+.attendance-label {
+    color: #64748b;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   RESULTS
+   ========================================= */
+
+.result-summary {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+}
+
+.result-summary h3 {
+    margin: 0;
+    color: #0f172a;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.result-summary p {
+    margin: 5px 0 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   TABLE
+   ========================================= */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.student-table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    background: #ffffff;
+}
+
+.student-table th {
+    background: #f1f5f9;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 11px 8px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.student-table td {
+    color: #475569;
+    font-size: 13px;
+    padding: 11px 8px;
+    border-bottom: 1px solid #e2e8f0;
+    word-wrap: break-word;
+}
+
+.student-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+
+/* =========================================
+   NOTICES
+   ========================================= */
+
+.notice-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 18px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.notice-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.notice-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.notice-date {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.notice-description {
+    font-size: 15px;
+    color: #475569;
+    line-height: 1.7;
+    white-space: pre-line;
+}
+
+.notice-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    background: #eff6ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-right: 14px;
+}
+
+.notice-heading {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.notice-heading h2 {
+    margin: 0;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.empty-notices {
+    text-align: center;
+    padding: 60px 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+}
+
+.empty-notices .icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.empty-notices h4 {
+    color: #334155;
+}
+
+.empty-notices p {
+    color: #64748b;
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   BADGES
+   ========================================= */
+
+.badge-active {
+    background: #dcfce7;
+    color: #166534;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.badge-inactive {
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   BUTTONS
+   ========================================= */
+
+.btn {
+    border-radius: 7px;
+}
+
+.btn-primary {
+    background: #2563eb;
+    border-color: #2563eb;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+
+/* =========================================
+   SCROLLBAR
+   ========================================= */
+
+.sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 992px) {
+
+    .sidebar {
+        width: 210px;
+    }
+
+    .main-content {
+        margin-left: 210px;
+        width: calc(100% - 210px);
+    }
+
+    .topbar {
+        padding: 15px 20px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        max-height: none;
+    }
+
+    .sidebar-header {
+        height: 60px;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .student-name {
+        margin-top: 5px;
+    }
+
+    .profile-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .topbar {
+        padding: 15px;
+    }
+
+    .topbar h3 {
+        font-size: 20px;
+    }
+
+    .container-fluid {
+        padding-left: 12px !important;
+        padding-right: 12px !important;
+    }
+
+    .content-card,
+    .profile-card,
+    .attendance-card,
+    .result-summary,
+    .subject-card {
+        padding: 15px;
+    }
+
+    .student-table th,
+    .student-table td {
+        font-size: 12px;
+        padding: 8px 5px;
+    }
+
+    .login-footer {
+    text-align: center;
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.login-footer a {
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.login-footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-divider {
+    color: #cbd5e1;
+    margin: 0 10px;
+}
+}
